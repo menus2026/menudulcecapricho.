@@ -1,0 +1,2743 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>MENU DULCE CAPRICHO</title>
+
+<link href="https://i.pinimg.com/736x/48/8f/a2/488fa22b7c58b64078aa0cc0572e996c.jpg">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:
+'Fredoka',
+'Segoe UI Emoji',
+'Apple Color Emoji',
+'Noto Color Emoji',
+sans-serif;
+}
+
+body{
+text-transform:uppercase;
+background:linear-gradient(180deg,#2a003f,#4b006e,#2a003f);
+overflow-x:hidden;
+}
+
+.app-container{
+width:430px;
+max-width:100%;
+margin:auto;
+min-height:100vh;
+background:linear-gradient(180deg,#2a003f 0%,#4b006e 50%,#2a003f 100%);
+
+box-shadow:0 0 30px rgba(0,0,0,.12);
+overflow:hidden;
+border-radius:25px 25px 0 0;
+}
+
+body{
+text-transform:uppercase;
+background:linear-gradient(180deg,#ffd7e8,#ffffff,#dff3ff);
+}
+
+/* =========================
+PANTALLAS
+========================= */
+
+.screen{
+width:100%;
+min-height:100vh;
+display:none;
+}
+
+.active{
+display:block;
+}
+
+/* =========================
+INICIO
+========================= */
+
+#inicio{
+background:linear-gradient(
+180deg,
+#2d0045 0%,
+#56007d 50%,
+#2d0045 100%
+);
+position:relative;
+overflow:hidden;
+}
+
+/*============= FRESAS FLOTANDO DECORACION============= */
+
+.floating{
+position:absolute;
+font-size:38px;
+opacity:.22;
+animation:float 14s linear infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(120vh) rotate(0deg);
+}
+
+100%{
+transform:translateY(-120vh) rotate(360deg);
+}
+
+}
+
+.f1{left:5%;animation-duration:12s;}
+.f2{left:20%;animation-duration:18s;}
+.f3{left:40%;animation-duration:15s;}
+.f4{left:60%;animation-duration:20s;}
+.f5{left:80%;animation-duration:13s;}
+
+.header{
+padding:30px 20px 10px;
+text-align:center;
+}
+
+.logo{
+width:120px;
+height:120px;
+margin:auto;
+border-radius:50%;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+.logo img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+.header h1{
+font-size:20px;
+font-weight:900;
+color:#ffd54f;
+margin-top:15px;
+letter-spacing:1px;
+}
+
+.header p{
+font-size:13px;
+font-weight:600;
+color:#777;
+margin-top:8px;
+padding:0 20px;
+}
+
+/* =========================HEADER========================= */
+
+.header{
+padding:35px 20px 20px;
+text-align:center;
+position:relative;
+z-index:2;
+background:linear-gradient(180deg,#ffd6e6,#fff6fb 55%,transparent 100%);
+border-radius:0 0 35px 35px;
+}
+
+/*=========================CONTENEDORCATEGORIAS=========================*/
+
+.categories{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:16px;
+padding:25px 15px 120px;
+}
+
+/* =========================BOTONES CATEGORIAS========================= */
+
+.category-card{
+width:90%;
+max-width:320px;
+background:linear-gradient(90deg,#4d0077,#7000a8,#4d0077);border:2px solid rgba(255,213,79,.25);
+border-radius:25px;
+padding:18px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.2s;
+cursor:pointer;
+}
+
+.category-card:active{
+transform:scale(.97);
+}
+
+.category-title{
+font-size:16px;
+font-weight:900;
+color:#c85f86;
+}
+
+.category-desc{
+font-size:12px;
+margin-top:6px;
+color:#666;
+}
+
+/* =========================RESPONSIVE========================= */
+
+
+
+/* =========================MENU========================= */
+
+#menu{
+background:linear-gradient(180deg,#2a003f,#4b006e,#2a003f);
+padding-bottom:120px;
+}
+
+.top-banner{
+padding:28px 22px;
+background:linear-gradient(135deg,#e8bfd3,#cfe8f7);
+border-radius:0 0 30px 30px;
+color:#d94d8a;
+text-align:center;
+box-shadow:0 8px 25px rgba(0,0,0,.12);
+}
+
+.top-banner h2{
+font-size:28px;
+font-weight:900;
+}
+
+.top-banner p{
+margin-top:8px;
+font-size:13px;
+letter-spacing:1px;
+}
+
+.products{
+padding:20px;
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.category{
+background:rgba(95,0,140,.35);
+border-radius:24px;
+padding:18px;
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.category-name{
+font-size:16px;
+font-weight:800;
+color:#ffd54f;
+margin-bottom:15px;
+text-align:center;
+}
+
+.product{
+background:rgba(95,0,140,.25);
+padding:14px;
+border-radius:18px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:12px;
+gap:10px;
+}
+
+.product-left{
+flex:1;
+}
+
+.product-title{
+font-size:15px;
+font-weight:700;
+color:#ffd54f;
+}
+
+.product-price{
+margin-top:5px;
+font-size:13px;
+color:#666;
+text-align:justify;
+}
+
+.add-btn{
+border:none;
+background:linear-gradient(180deg,#ffd54f,#ffb300);color:#3a0055;
+color:white;
+padding:10px 16px;
+border-radius:12px;
+font-weight:700;
+cursor:pointer;
+}
+
+.add-btn:active{
+transform:scale(.95);
+}
+
+/* =========================BOTONES FLOTANTES========================= */
+
+.float-buttons{
+position:fixed;
+right:15px;
+bottom:25px;
+display:flex;
+flex-direction:column;
+gap:12px;
+z-index:9999;
+}
+
+.float-btn{
+width:55px;
+height:55px;
+border-radius:50%;
+background:linear-gradient(180deg,#ffd54f,#ffb300);
+border:none;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+font-size:20px;
+}
+
+/* =========================CARRITO========================= */
+
+.cart-panel{
+position:fixed;
+top:0;
+right:-100%;
+width:92%;
+max-width:290px;
+height:100vh;
+background:#2d0045;
+z-index:99999;
+transition:.35s;
+padding:25px;
+overflow-y:auto;
+}
+
+.cart-panel.active{
+right:0;
+}
+
+.cart-title{
+font-size:28px;
+font-weight:900;
+color:#ffd54f;
+margin-bottom:25px;
+}
+
+.cart-item{
+background:rgba(95,0,140,.25);
+padding:15px;
+border-radius:18px;
+margin-bottom:12px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+font-weight:600;
+color:white;
+}
+
+.total{
+margin-top:25px;
+font-size:24px;
+font-weight:900;
+color:#ffd54f;
+text-shadow:0 0 8px rgba(255,213,79,.4);
+}
+
+.send-btn{
+margin-top:20px;
+width:100%;
+padding:16px;
+border:none;
+border-radius:18px;
+background:linear-gradient(180deg,#ffd54f,#ffb300);color:#3a0055;
+color:white;
+font-size:17px;
+font-weight:700;
+cursor:pointer;
+}
+
+/* =========================
+ADMIN
+========================= */
+
+#adminPanel{
+position:fixed;
+top:0;
+left:-100%;
+width:100%;
+height:100vh;
+background:rgba(95,0,140,.35);
+z-index:999999;
+transition:.35s;
+overflow-y:auto;
+padding:25px;
+}
+
+#adminPanel.active{
+left:0;
+}
+
+.admin-title{
+text-align:center;
+font-size:30px;
+font-weight:900;
+color:#ffd54f;
+margin-bottom:25px;
+}
+
+.admin-box{
+background:rgba(95,0,140,.25);
+padding:18px;
+border-radius:20px;
+margin-bottom:20px;
+}
+
+.admin-box h3{
+text-align:center;
+margin-bottom:15px;
+color:#333;
+}
+
+.admin-box input{
+text-transform:uppercase;
+width:100%;
+padding:14px;
+border:none;
+border-radius:14px;
+margin-bottom:12px;
+background:rgba(95,0,140,.35);
+}
+
+.admin-btn{
+width:70%;
+display:block;
+margin-left:auto;
+margin-right:auto;
+margin-bottom:12px;
+width:100%;
+padding:15px;
+border:none;
+border-radius:14px;
+background:linear-gradient(180deg,#ffd54f,#ffb300);color:#3a0055;
+color:white;
+font-weight:700;
+cursor:pointer;
+}
+
+.logout-btn{
+width:85% !important;
+margin-left:auto;
+margin-right:auto;
+margin-top:25px;
+background:#222;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+
+
+
+.cart-btn{position:relative;}
+#cartCount{
+position:absolute;
+top:-8px;
+right:-8px;
+z-index:2;
+background:#ff3b7a;
+color:#fff;
+font-size:10px;
+font-weight:900;
+padding:2px 6px;
+border-radius:20px;
+min-width:16px;
+text-align:center;
+}
+
+/* =========================
+CATEGORÍAS BOTONES ADMIN
+========================= */
+
+.cat-btn{
+width:100%;
+padding:10px;
+border:none;
+border-radius:14px;
+background:#2d0045;
+margin-bottom:10px;
+font-weight:700;
+color:#ffd54f;
+box-shadow:0 8px 20px rgba(0,0,0,.08);d
+cursor:pointer;
+transition:.2s;
+}
+
+.cat-btn:active{
+transform:scale(.97);
+}
+
+.cat-btn.active{
+background:linear-gradient(180deg,#ffd54f,#ffb300);color:#3a0055;
+color:#fff;
+}
+.selected-option{
+background:linear-gradient(180deg,#ffd54f,#ffb300) !important;
+color:#3a0055 !important;
+border:3px solid #ffd54f !important;
+box-shadow:0 0 15px rgba(255,213,79,.7);
+}
+
+.cat-btn.active,
+.cat-btn.selected-option{
+background:linear-gradient(180deg,#ffd54f,#ffb300) !important;
+color:#3a0055 !important;
+border:3px solid #ffd54f !important;
+box-shadow:0 0 15px rgba(255,213,79,.7);
+}
+</style>
+
+<style id="tema-morado-dorado">
+body,#menu,#inicio{
+background:linear-gradient(180deg,#2d0045,#56007d,#2d0045)!important;
+}
+.header{
+background:transparent!important;
+}
+.logo{
+border:4px solid #ffd54f!important;
+box-shadow:0 0 25px rgba(255,213,79,.5)!important;
+}
+.category-title,.category-name,.product-title,.header h1{
+color:#fff!important;
+-webkit-text-stroke:1px rgba(255,255,255,.5);
+text-shadow:0 0 8px rgba(255,255,255,.4);
+}
+.header h1{
+color:#ffd54f!important;
+}
+.header p,.product-price{
+color:#fff!important;
+}
+.category-card{
+box-shadow:0 0 20px rgba(255,213,79,.15)!important;
+border-radius:30px!important;
+}
+</style>
+
+
+<style id="ajustes-finales">
+/* Encabezado de categorías */
+.top-banner h2,
+.top-banner p{
+color:#ffd54f !important;
+text-shadow:0 0 8px rgba(255,213,79,.4);
+}
+
+/* Iconos volver, carrito y ajustes en amarillo */
+.float-btn{
+color:#ffd54f !important;
+font-weight:900 !important;
+}
+</style>
+
+
+<style id="correccion-morado-final">
+/* Quitar tonos rosas visibles y llevarlos a morado */
+.top-banner{
+background:linear-gradient(135deg,#3d005f,#65009b) !important;
+color:#ffd54f !important;
+}
+
+.top-banner h2,
+.top-banner p,
+.category-name,
+.product-title{
+color:#ffd54f !important;
+}
+
+/* Iconos flotantes amarillos */
+.float-btn{
+color:#ffd54f !important;
+}
+
+.float-btn *{
+color:#ffd54f !important;
+}
+</style>
+
+</head>
+<body>
+
+<div class="app-container">
+
+<!-- =========================INICIO BODY========================= -->
+
+<section id="inicio" class="screen active">
+
+<div class="floating f1">🍓</div>
+<div class="floating f2">🍓</div>
+<div class="floating f3">🍓</div>
+<div class="floating f4">🍓</div>
+<div class="floating f5">🍓</div>
+
+
+<div class="header">
+
+<div class="logo">
+<img src="https://i.pinimg.com/736x/74/32/5f/74325f65c9c4f1f968f1104055f37e98.jpg">
+</div>
+
+<h1>DULCE CAPRICHO</h1>
+<p>CAPRICHOS QUE SABEN A FELICIDAD</p>
+
+</div>
+
+<div class="categories">
+
+<div class="category-card" onclick="abrirCategoria('CREPPAS DULCES')">
+<div class="category-title">CREPPAS DULCES</div>
+</div>
+
+<div class="category-card" onclick="abrirCategoria('MINI HOTCAKES')">
+<div class="category-title">MINI HOTCAKES</div>
+</div>
+
+<div class="category-card" onclick="abrirCategoria('WAFFLES')">
+<div class="category-title">WAFFLES</div>
+</div>
+
+<div class="category-card" onclick="abrirCategoria('POSTRES')">
+<div class="category-title">POSTRES</div>
+</div>
+
+<div class="category-card" onclick="abrirCategoria('BEBIDAS')">
+<div class="category-title">BEBIDAS</div>
+</div>
+
+<div class="category-card" onclick="abrirCategoria('SNACKS')">
+<div class="category-title">SNACKS</div>
+</div>
+
+<div class="category-card" onclick="abrirCategoria('DESAYUNOS SORPRESA')">
+<div class="category-title">DESAYUNOS SORPRESA</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================MENU FRUTAS CON CREMA========================= -->
+
+<section id="menu" class="screen">
+
+<div class="top-banner">
+
+<h2 id="menuTitle">MENÚ</h2>
+
+<p>ELIGE TU ANTOJO FAVORITO</p>
+
+</div>
+
+<div class="products" id="products"></div>
+
+</section>
+
+<!-- =========================
+BOTONES
+========================= -->
+
+<div class="float-buttons">
+
+<button class="float-btn" onclick="volverInicio()">
+🔙
+</button>
+
+<button class="float-btn cart-btn" onclick="toggleCart()">🛒<span id="cartCount">0</span></button>
+
+<button class="float-btn" onclick="openAdmin()">
+⚙️
+</button>
+
+</div>
+
+<!-- =========================
+CARRITO
+========================= -->
+
+<div class="cart-panel" id="cartPanel">
+
+<div class="cart-title">
+Tu carrito
+</div>
+
+<div id="cartItems"></div>
+
+<div class="total" id="total">
+Total: $0
+</div>
+
+<button class="send-btn" onclick="toggleCart()">
+REGRESAR
+</button>
+
+<button class="send-btn" onclick="sendWhatsApp()">
+ENVIAR PEDIDO
+</button>
+
+</div>
+
+<!-- =========================
+ADMIN
+========================= -->
+
+<div id="adminPanel">
+
+<div class="admin-title">
+MODO PROPIETARIO
+</div>
+
+<div class="admin-box">
+
+
+<button class="admin-btn" onclick="toggleFormProducto()">
+➕ AÑADIR PRODUCTO
+</button>
+
+<!-- 🧾 FORMULARIO OCULTO -->
+<div id="formProducto" style="display:none; margin-top:15px;">
+
+<input type="text" id="newName" placeholder="NOMBRE" style="text-align:center;font-weight:700;">
+<input type="text" id="newDesc" placeholder="DESCRIPCIÓN" style="text-align:center;font-weight:700;">
+<input type="number" id="newPrice" placeholder="PRECIO" style="text-align:center;font-weight:700;">
+  
+<input type="text" value="CATEGORÍAS" readonly onclick="toggleCategorias()" style="cursor:pointer;text-align:center;font-weight:700;">
+<div id="categorySelector" style="display:none;"></div>
+<div id="categoriaElegida" style="text-align:center;font-weight:900;margin:10px 0;"></div>
+
+  <input type="hidden" id="newCategory">
+  
+  
+</select>
+
+<button class="cat-btn" type="button">FRUTAS</button>
+<input type="text" id="newFlavors" placeholder="FRESA,MANGO,UVA">
+
+<button class="cat-btn" type="button">TOPPINGS SIN COSTO</button>
+<input type="text" id="newFreeToppings" placeholder="AMARANTO,COCO TOSTADO">
+
+<button class="cat-btn" type="button">TOPPINGS CON COSTO</button>
+<input type="text" id="newPaidToppings" placeholder="NUEZ:10,CHOCOLATE:8">
+
+
+<button class="admin-btn" onclick="addProduct()">
+Guardar producto
+</button>
+
+</div>
+
+<div id="adminMainButtons"><button class="admin-btn" onclick="editProduct()">EDITAR PRODUCTO</button>
+<button class="admin-btn" onclick="toggleProduct()">DESACTIVAR PRODUCTO</button>
+
+
+</div>
+
+
+<div id="editProductsList" style="display:none;margin-top:15px;"></div>
+<div id="disableProductsList" style="display:none;margin-top:15px;"></div>
+</div><button class="admin-btn logout-btn" onclick="closeAdmin()">SALIR DE MODO PROPIETARIO</button>
+
+</div>
+
+<script>
+
+/* V14 BASE CON SOPORTE VISUAL PARA SABORES Y TOPPINGS */
+/* =========================PRODUCTOS========================= */
+
+let products = [
+
+{
+categoria:'CREPPAS DULCES',
+items:[
+{
+nombre:'CREPPA',
+descripcion:'+1 TOPPING + 1 FRUTA + 1 UNTABLE',
+precio:75
+}
+]
+},
+
+{
+categoria:'MINI HOTCAKES',
+items:[
+{
+nombre:'MINI HOTCAKES',
+descripcion:'+1 TOPPING + 1 FRUTA + 1 UNTABLE',
+precio:70
+}
+]
+},
+
+{
+categoria:'WAFFLES',
+items:[
+{
+nombre:'WAFFLE',
+descripcion:'+1 TOPPING + 1 FRUTA + 1 UNTABLE',
+precio:75
+}
+]
+},
+
+{
+categoria:'POSTRES',
+items:[
+{nombre:'CARLOTA',precio:27},
+{nombre:'GELATINA DE MOSAICO',precio:25},
+{nombre:'CHOCOFLAN',precio:40},
+{nombre:'FLAN NAPOLITANO',precio:40}
+]
+},
+
+{
+categoria:'BEBIDAS',
+items:[
+{
+nombre:'FRAPPES CLÁSICOS',
+descripcion:'',
+precio:80
+},
+{
+nombre:'FRAPPES PREMIUM',
+descripcion:'',
+precio:95
+},
+{
+nombre:'SMOOTHIE',
+precio:60
+}
+]
+},
+
+{
+categoria:'SNACKS',
+items:[
+{nombre:'PLATANITOS FRITOS',precio:55},
+{nombre:'NACHOS CON QUESO',precio:45},
+{nombre:'ELOTES EN VASO',precio:40}
+]
+},
+
+{
+categoria:'DESAYUNOS SORPRESA',
+items:[
+{
+nombre:'COTIZA PERSONALMENTE',
+precio:0
+}
+]
+}
+
+];
+
+let cart = [];
+let ultimaPantalla='inicio';
+
+/* =========================
+ABRIR CATEGORIA
+========================= */
+
+function abrirCategoria(nombre){
+
+document.getElementById('inicio').classList.remove('active');
+document.getElementById('menu').classList.add('active');
+
+document.getElementById('menuTitle').innerText = nombre;
+
+const container = document.getElementById('products');
+
+container.innerHTML = '';
+
+const categoria = products.find(
+p => p.categoria === nombre
+);
+
+if(!categoria){
+container.innerHTML = '<div class="category">Categoría no encontrada</div>';
+return;
+}
+
+categoria.items.forEach(item=>{
+
+let accion = `addToCart('${item.nombre}',${item.precio})`;
+
+if(nombre==='CREPPAS DULCES'){
+  accion=`abrirCreppaPersonalizada(${item.precio})`;
+}
+
+if(nombre==='MINI HOTCAKES'){
+  accion=`abrirMiniHotcakes(${item.precio})`;
+}
+
+if(nombre==='WAFFLES'){
+  accion=`abrirWafflePersonalizado(${item.precio})`;
+}
+
+if(nombre==='DESAYUNOS SORPRESA'){
+  accion=`cotizarDesayuno()`;
+}
+
+if(item.nombre==='FRAPPES CLÁSICOS'){
+  accion=`seleccionarFrappeClasico(${item.precio})`;
+}
+
+if(item.nombre==='SMOOTHIE'){
+  accion=`abrirSmoothieSabores(${item.precio})`;
+}
+
+if(item.nombre==='FRAPPES PREMIUM'){
+  accion=`seleccionarFrappePremium(${item.precio})`;
+}
+
+container.innerHTML += `
+<div class="category">
+  <div class="product">
+    <div class="product-left">
+      <div class="product-title">${item.nombre} — $${item.precio}</div>
+      <div class="product-price">${item.descripcion || ''}</div>
+    </div>
+
+    <button class="add-btn"
+    onclick="${accion}">
+    AGREGAR
+    </button>
+
+  </div>
+</div>
+`;
+
+});
+
+}
+
+/* =========================
+VOLVER
+========================= */
+
+function volverInicio(){
+
+document.getElementById('menu')
+.classList.remove('active');
+
+document.getElementById('inicio')
+.classList.add('active');
+
+}
+
+/* =========================
+CARRITO
+========================= */
+
+function addToCart(nombre,precio){
+
+let existente = cart.find(i=>i.nombre===nombre);
+
+if(existente){
+existente.cantidad=(existente.cantidad||1)+1;
+}else{
+cart.push({nombre,precio,cantidad:1});
+}
+
+renderCart();
+
+}
+
+function renderCart(){
+
+const items=document.getElementById('cartItems');
+
+items.innerHTML='';
+
+let total=0;
+let cantidadTotal=0;
+
+cart.forEach(item=>{
+
+const cantidad=item.cantidad||1;
+
+total += item.precio*cantidad;
+cantidadTotal += cantidad;
+
+items.innerHTML += `
+<div class="cart-item">
+<div>${item.nombre} X${cantidad}</div>
+<div>$${item.precio*cantidad}</div>
+</div>
+`;
+
+});
+
+document.getElementById('total').innerHTML=`TOTAL: $${total}`;
+
+const badge=document.getElementById('cartCount');
+if(badge) badge.innerText=cantidadTotal;
+
+}
+
+function toggleCart(){
+
+document.getElementById('cartPanel')
+.classList.toggle('active');
+
+}
+
+function sendWhatsApp(){
+
+let text='🍓 *PEDIDO* 🍓\n\n';
+let total=0;
+
+cart.forEach(item=>{
+const cantidad=item.cantidad||1;
+const subtotal=item.precio*cantidad;
+
+text+=`• ${item.nombre} x${cantidad} - $${subtotal}\n`;
+total+=subtotal;
+});
+
+text+=`\n💰 TOTAL: $${total}`;
+
+window.open(
+`https://wa.me/522298727583?text=${encodeURIComponent(text)}`,
+'_blank'
+);
+
+}
+
+/* =========================
+ADMIN
+========================= */
+
+function openAdmin(){
+
+let pass = prompt('Contraseña');
+
+if(pass === '1234'){
+
+document.getElementById('adminPanel')
+.classList.add('active');
+
+}else{
+
+alert('Contraseña incorrecta');
+
+}
+
+}
+
+function closeAdmin(){
+
+document.getElementById('adminPanel')
+.classList.remove('active');
+
+}
+
+function addProduct(){
+
+const name =
+document.getElementById('newName').value;
+
+const desc =
+document.getElementById('newDesc').value;
+
+const price =
+document.getElementById('newPrice').value;
+
+const category =
+document.getElementById('newCategory').value;
+
+if(!name || !price || !category){
+
+alert('Completa todo');
+
+return;
+
+}
+
+let cat = products.find(
+c => c.categoria === category
+);
+
+if(cat){
+
+cat.items.push({
+nombre:name,
+descripcion:desc,
+precio:Number(price),
+agotado:false
+});
+
+}else{
+
+products.push({
+categoria:category,
+items:[
+{
+nombre:name,
+precio:Number(price)
+}
+]
+});
+
+}
+
+
+alert('Producto agregado');
+
+}
+
+
+
+/* ========AGREGAR PRODCUTO=========== */
+function toggleFormProducto(){
+
+const form=document.getElementById('formProducto');
+const botones=document.getElementById('adminMainButtons'); const addBtn=document.querySelector('.admin-box .admin-btn');
+
+form.style.display='block';
+document.getElementById('editProductsList').style.display='none';
+document.getElementById('disableProductsList').style.display='none';
+if(botones) botones.style.display='none'; if(addBtn) addBtn.style.display='none';
+
+if(!document.getElementById('volverAgregar')){
+const b=document.createElement('button');
+b.id='volverAgregar';
+b.className=''; b.style='position:absolute;top:10px;right:10px;width:45px;height:45px;border-radius:50%;border:none;background:linear-gradient(180deg,#ffd54f,#ffb300);color:#3a0055;color:white;font-weight:900;z-index:9999;';
+b.innerText='↩';
+b.onclick=function(){
+form.style.display='none';
+if(botones) botones.style.display='block'; if(addBtn) addBtn.style.display='block';
+b.remove();
+};
+form.prepend(b);
+}
+
+renderCategorias();
+}
+
+const categorias = [
+"CREPPAS DULCES",
+"MINI HOTCAKES",
+"WAFFLES",
+"POSTRES",
+"BEBIDAS",
+"SNACKS",
+"DESAYUNOS SORPRESA"
+];
+
+function renderCategorias(){
+
+const cont = document.getElementById("categorySelector");
+cont.innerHTML = "";
+
+categorias.forEach(cat => {
+
+cont.innerHTML += `
+<button class="cat-btn" onclick="selectCategory('${cat}', this)">
+${cat}
+</button>
+`;
+
+});
+
+}
+
+function selectCategory(cat, btn){
+
+document.getElementById("newCategory").value = cat;
+
+document.querySelectorAll(".cat-btn")
+.forEach(b => b.classList.remove("active"));
+
+btn.classList.add("active");
+
+}
+
+
+function toggleCategorias(){
+const c=document.getElementById('categorySelector');
+c.style.display=(c.style.display==='block')?'none':'block';
+}
+
+const _oldSelectCategory=selectCategory;
+selectCategory=function(cat,btn){
+_oldSelectCategory(cat,btn);
+document.getElementById('categoriaElegida').innerText=cat.toUpperCase();
+document.getElementById('categorySelector').style.display='none';
+}
+
+
+function editProduct(){
+const box=document.getElementById('editProductsList');
+box.style.display='block';
+box.innerHTML='<h3>SELECCIONA PRODUCTO</h3>';
+
+products.forEach(cat=>{
+cat.items.forEach(item=>{
+box.innerHTML += `<button class="cat-btn" onclick="loadEditProduct('${item.nombre.replace(/'/g,"")}')">${item.nombre}</button>`;
+});
+});
+}
+
+function loadEditProduct(nombre){
+let p=null;
+products.forEach(c=>c.items.forEach(i=>{if(i.nombre===nombre)p=i;}));
+if(!p)return;
+
+document.getElementById('formProducto').style.display='block';
+document.getElementById('newName').value=(p.nombre||'').toUpperCase();
+document.getElementById('newDesc').value=(p.descripcion||'').toUpperCase();
+document.getElementById('newPrice').value=p.precio||'';
+
+window.productoEditando=p;
+}
+
+function toggleProduct(){
+const box=document.getElementById('disableProductsList');
+box.style.display='block';
+box.innerHTML='<h3>SELECCIONA PRODUCTO</h3>';
+
+products.forEach(cat=>{
+cat.items.forEach(item=>{
+box.innerHTML += `<button class="cat-btn" onclick="activarDesactivarProducto('${item.nombre.replace(/'/g,"")}')">${item.nombre} ${item.agotado?'(DESACTIVADO)':''}</button>`;
+});
+});
+}
+
+function activarDesactivarProducto(nombre){
+let p=null;
+products.forEach(c=>c.items.forEach(i=>{if(i.nombre===nombre)p=i;}));
+if(!p)return;
+p.agotado=!p.agotado;
+localStorage.setItem('productos',JSON.stringify(products));
+alert(p.agotado?'PRODUCTO DESACTIVADO':'PRODUCTO ACTIVADO');
+toggleProduct();
+}
+
+
+function mostrarBotonRegreso(){
+ let existente=document.getElementById('backAdminFixed');
+ if(existente) return;
+ const b=document.createElement('button');
+ b.id='backAdminFixed';
+ b.innerHTML='↩';
+ b.style='position:absolute;top:10px;right:10px;width:45px;height:45px;border-radius:50%;border:none;background:linear-gradient(180deg,#ffd54f,#ffb300);color:#3a0055;color:#fff;font-weight:900;z-index:99999;';
+ b.onclick=function(){
+   document.getElementById('editProductsList').style.display='none';
+   document.getElementById('disableProductsList').style.display='none';
+   document.getElementById('formProducto').style.display='none';
+   const m=document.getElementById("adminMainButtons");
+   if(m) m.style.display='block';
+ };
+ document.getElementById('adminPanel').appendChild(b);
+}
+
+const _editProductOriginal = editProduct;
+editProduct = function(){
+ mostrarBotonRegreso();
+ _editProductOriginal();
+}
+
+const _toggleProductOriginal = toggleProduct;
+toggleProduct = function(){
+ mostrarBotonRegreso();
+ _toggleProductOriginal();
+}
+
+/* ========================= */
+
+let frutaSeleccion = {
+sabor:"",
+vaso:"",
+toppings:[],
+dobles:[],
+premium:[],
+precioVaso:0
+};
+
+function abrirFlujoFrutas(){
+
+document.getElementById('inicio').classList.remove('active');
+document.getElementById('menu').classList.add('active');
+
+document.getElementById('menuTitle').innerText = "FRUTAS CON CREMA";
+
+const categoria = products.find(p=>p.categoria==='FRUTAS CON CREMA');
+
+if(!categoria || !categoria.config){
+  document.getElementById('products').innerHTML =
+  `<div class="category">ERROR: CONFIG NO ENCONTRADA</div>`;
+  return;
+}
+
+const config = categoria.config;
+
+let html = `<div class="category"><div class="category-name">ELIGE TU FRUTA BASE</div>`;
+
+config.sabores.forEach(s=>{
+html += `<button class="cat-btn" onclick="selectSabor('${s}')">${s}</button>`;
+});
+
+html += `</div>`;
+
+document.getElementById('products').innerHTML = html;
+}
+
+function selectSabor(sabor){
+
+frutaSeleccion.sabor = sabor;
+
+const config = products.find(p=>p.categoria==='FRUTAS CON CREMA').config;
+
+let html = `<div class="category"><div class="category-name">ELIGE EL TAMÑO DE TU VASO</div>`;
+
+config.vasos.forEach(v=>{
+html += `<button class="cat-btn" 
+onclick="selectVaso('${v.nombre.replace(/'/g,"")}',${v.precio})"
+>${v.nombre} $${v.precio}</button>`;
+});
+
+html += `</div>`;
+
+document.getElementById('products').innerHTML = html;
+}
+
+function selectVaso(nombre,precio){
+
+frutaSeleccion.vaso = nombre;
+frutaSeleccion.precioVaso = precio;
+
+const config = products.find(p=>p.categoria==='FRUTAS CON CREMA').config;
+
+let html = `<div class="category">
+<div class="category-name">TOPPING BÁSICO (SOLO 1)</div>`;
+
+config.toppings.forEach(t=>{
+html += `<button class="cat-btn basico-btn" onclick="toggleTopping('${t}')">${t}</button>`;
+});
+
+html += `<div class="category-name">TOPPING DOBLE +$10 C/U</div>`;
+[
+  "🍪 OREO",
+  "🍌 PLÁTANO",
+  "🍎 MANZANA",
+  "🌈 GRANILLO",
+  "🍦 CHANTILLY",
+  "🍑 DURAZNO",
+  "🍇 UVA",
+  "🌰 NUEZ",
+  "🥜 ALMENDRA",
+  "🍫 CHISPAS DE CHOCOLATE"
+].forEach(t=>{
+  html += `<button class="cat-btn" onclick="toggleDoble('${t}')">${t}</button>`;
+});
+
+html += `<div class="category-name">TOPPING PREMIUM +$25 C/U</div>`;
+[
+  "🍫 KINDER DELICE",
+  "🐧 PINGÜINO MARINELA",
+  "🍫 CHOCORROLES",
+  "🌀 ROLLO",
+  "🍩 MINI DONITAS"
+].forEach(t=>{
+  html += `<button class="cat-btn" onclick="togglePremium('${t}')">${t}</button>`;
+});
+
+html += `<button class="admin-btn" onclick="finalizarFruta(${precio})">AGREGAR AL CARRITO</button></div>`;
+
+document.getElementById('products').innerHTML = html;
+}
+
+function toggleTopping(t){
+frutaSeleccion.toppings=[t];
+document.querySelectorAll('.basico-btn').forEach(x=>x.classList.remove('selected-option'));
+if(event && event.target) event.target.classList.add('selected-option');
+}
+
+function toggleDoble(t){
+if(frutaSeleccion.dobles.includes(t)){
+frutaSeleccion.dobles=frutaSeleccion.dobles.filter(x=>x!==t);
+event.target.classList.remove('selected-option');
+}else{
+frutaSeleccion.dobles.push(t);
+event.target.classList.add('selected-option');
+}
+}
+
+function togglePremium(t){
+if(frutaSeleccion.premium.includes(t)){
+frutaSeleccion.premium=frutaSeleccion.premium.filter(x=>x!==t);
+event.target.classList.remove('selected-option');
+}else{
+frutaSeleccion.premium.push(t);
+event.target.classList.add('selected-option');
+}
+}
+
+function finalizarFruta(precio){
+
+let extras=(frutaSeleccion.dobles.length*10)+(frutaSeleccion.premium.length*25);
+let total=precio+extras;
+
+let productoFinal=`FRUTAS CON CREMA (${frutaSeleccion.sabor} - ${frutaSeleccion.vaso})`;
+
+if(frutaSeleccion.toppings.length){
+productoFinal += " | BASICO: "+frutaSeleccion.toppings.join(",");
+}
+if(frutaSeleccion.dobles.length){
+productoFinal += " | DOBLE: "+frutaSeleccion.dobles.join(",");
+}
+if(frutaSeleccion.premium.length){
+productoFinal += " | PREMIUM: "+frutaSeleccion.premium.join(",");
+}
+
+addToCart(productoFinal,total);
+
+frutaSeleccion={sabor:'',vaso:'',toppings:[],dobles:[],premium:[],precioVaso:0};
+
+volverInicio();
+}
+
+let waffleSencillo = {
+ingrediente:"",
+untable:"",
+precio:50
+};
+
+function abrirWaffleSencillo(precio){
+
+waffleSencillo={
+ingrediente:"",
+untable:"",
+precio:precio
+};
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE 1 INGREDIENTE
+</div>
+`;
+
+[
+"🍓 FRESA",
+"🍑 DURAZNO EN ALMÍBAR",
+"🍇 UVA VERDE",
+"🥥 COCO RALLADO",
+"🍪 GALLETA OREO",
+"🥜 MAZAPÁN",
+"🌰 ALMENDRA",
+"🌰 NUEZ"
+].forEach(i=>{
+
+html += `
+<button class="cat-btn"
+onclick="selectIngrediente('${i}')">
+${i}
+</button>
+`;
+
+});
+
+html += `</div>`;
+
+document.getElementById('products').innerHTML=html;
+
+}
+
+function selectIngrediente(ingrediente){
+
+waffleSencillo.ingrediente=ingrediente;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE 1 UNTABLE
+</div>
+`;
+
+[
+"🍫 NUTELLA",
+"🥛 LECHERA",
+"🍇 MERMELADA DE ZARZAMORA",
+"🍓 MERMELADA DE FRESA",
+"🍫 HERSHEY'S"
+].forEach(u=>{
+
+html += `
+<button class="cat-btn"
+onclick="selectUntable('${u}')">
+${u}
+</button>
+`;
+
+});
+
+html += `</div>`;
+
+document.getElementById('products').innerHTML=html;
+
+}
+
+function selectUntable(untable){
+
+waffleSencillo.untable=untable;
+
+const nombre=
+`WAFFLE SENCILLO (${waffleSencillo.ingrediente} + ${waffleSencillo.untable})`;
+
+addToCart(
+nombre,
+waffleSencillo.precio
+);
+
+volverInicio();
+
+}
+
+let creppaSencilla = {
+ingrediente:"",
+untable:"",
+precio:50
+};
+
+function abrirCreppaSencilla(precio){
+
+creppaSencilla={
+ingrediente:"",
+untable:"",
+precio:precio
+};
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE 1 INGREDIENTE
+</div>
+`;
+
+[
+"🍓 FRESA",
+"🍑 DURAZNO EN ALMÍBAR",
+"🍇 UVA VERDE",
+"🥥 COCO RALLADO",
+"🍪 GALLETA OREO",
+"🥜 MAZAPÁN",
+"🌰 ALMENDRA",
+"🌰 NUEZ"
+].forEach(i=>{
+
+html += `
+<button class="cat-btn"
+onclick="selectIngredienteCreppa('${i}')">
+${i}
+</button>
+`;
+
+});
+
+html += `</div>`;
+
+document.getElementById('products').innerHTML=html;
+
+}
+
+function selectIngredienteCreppa(ingrediente){
+
+creppaSencilla.ingrediente=ingrediente;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE 1 UNTABLE
+</div>
+`;
+
+[
+"🍫 NUTELLA",
+"🥛 LECHERA",
+"🍇 MERMELADA DE ZARZAMORA",
+"🍓 MERMELADA DE FRESA",
+"🍫 HERSHEY'S"
+].forEach(u=>{
+
+html += `
+<button class="cat-btn"
+onclick="selectUntableCreppa('${u}')">
+${u}
+</button>
+`;
+
+});
+
+html += `</div>`;
+
+document.getElementById('products').innerHTML=html;
+
+}
+
+function selectUntableCreppa(untable){
+
+creppaSencilla.untable=untable;
+
+const nombre=
+`CREPPA SENCILLA (${creppaSencilla.ingrediente} + ${creppaSencilla.untable})`;
+
+addToCart(nombre,creppaSencilla.precio);
+
+volverInicio();
+
+}
+
+
+let creppaSalada = {
+ingrediente:"",
+untable:"",
+precio:50
+};
+
+function abrirCreppaSalada(precio){
+
+creppaSalada={
+ingrediente:"",
+untable:"",
+precio:precio
+};
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE 1 INGREDIENTE
+</div>
+`;
+
+[
+"🍄 CHAMPIÑONES",
+"🍳 HUEVO ESTRELLADO",
+"🌰 NUEZ",
+"🌭 SALCHICHA",
+"🥓 TOCINO",
+"🍖 JAMÓN",
+"🌶️ CHORIZO",
+"🍍 PIÑA",
+"🍕 PEPPERONI",
+"🥩 MORTADELA"
+].forEach(i=>{
+
+html += `
+<button class="cat-btn"
+onclick="selectIngredienteSalado('${i}')">
+${i}
+</button>
+`;
+
+});
+
+html += `</div>`;
+
+document.getElementById('products').innerHTML=html;
+
+}
+
+function selectIngredienteSalado(ingrediente){
+
+creppaSalada.ingrediente=ingrediente;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE 1 UNTABLE
+</div>
+`;
+
+[
+"🧀 QUESO PHILADELPHIA",
+"🧀 QUESO PARMESANO",
+"🧀 QUESO MANCHEGO",
+"🌶️ CHIPOTLE",
+"🍅 CATSUP",
+"🧀 QUESO MOZZARELLA"
+].forEach(u=>{
+
+html += `
+<button class="cat-btn"
+onclick="selectUntableSalado('${u}')">
+${u}
+</button>
+`;
+
+});
+
+html += `</div>`;
+
+document.getElementById('products').innerHTML=html;
+
+}
+
+function selectUntableSalado(untable){
+
+creppaSalada.untable=untable;
+
+const nombre=
+`CREPPA SENCILLA SALADA (${creppaSalada.ingrediente} + ${creppaSalada.untable})`;
+
+addToCart(
+nombre,
+creppaSalada.precio
+);
+
+volverInicio();
+
+}
+
+let waffleSalado = {
+ingrediente:"",
+untable:"",
+precio:50
+};
+
+function abrirWaffleSalado(precio){
+
+waffleSalado={
+ingrediente:"",
+untable:"",
+precio:precio
+};
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE 1 INGREDIENTE
+</div>
+`;
+
+[
+"🍄 CHAMPIÑONES",
+"🍳 HUEVO ESTRELLADO",
+"🌰 NUEZ",
+"🌭 SALCHICHA",
+"🥓 TOCINO",
+"🍖 JAMÓN",
+"🌶️ CHORIZO",
+"🍍 PIÑA",
+"🍕 PEPPERONI",
+"🥩 MORTADELA"
+].forEach(i=>{
+
+html += `
+<button class="cat-btn"
+onclick="selectIngredienteWaffleSalado('${i}')">
+${i}
+</button>
+`;
+
+});
+
+html += `</div>`;
+
+document.getElementById('products').innerHTML=html;
+
+}
+
+function selectIngredienteWaffleSalado(ingrediente){
+
+waffleSalado.ingrediente=ingrediente;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE 1 UNTABLE
+</div>
+`;
+
+[
+"🧀 QUESO PHILADELPHIA",
+"🧀 QUESO PARMESANO",
+"🧀 QUESO MANCHEGO",
+"🌶️ CHIPOTLE",
+"🍅 CATSUP",
+"🧀 QUESO MOZZARELLA"
+].forEach(u=>{
+
+html += `
+<button class="cat-btn"
+onclick="selectUntableWaffleSalado('${u}')">
+${u}
+</button>
+`;
+
+});
+
+html += `</div>`;
+
+document.getElementById('products').innerHTML=html;
+
+}
+
+function selectUntableWaffleSalado(untable){
+
+waffleSalado.untable=untable;
+
+const nombre=
+`WAFFLE SENCILLO SALADO (${waffleSalado.ingrediente} + ${waffleSalado.untable})`;
+
+addToCart(nombre,waffleSalado.precio);
+
+volverInicio();
+
+}
+
+let raspadoActual={};
+
+function abrirRaspado(nombre,precio){
+
+raspadoActual={
+nombre:nombre,
+precio:precio
+};
+
+document.getElementById('products').innerHTML=`
+<div class="category">
+
+<div class="category-name">
+¿DESEAS AGREGAR LECHE?
+</div>
+
+<button class="cat-btn"
+onclick="finalizarRaspado(false)">
+SIN LECHE
+</button>
+
+<button class="cat-btn"
+onclick="finalizarRaspado(true)">
+CON LECHE +$25
+</button>
+
+</div>
+`;
+}
+
+function finalizarRaspado(conLeche){
+
+let nombre=raspadoActual.nombre;
+let precio=raspadoActual.precio;
+
+if(conLeche){
+nombre+=' + LECHE';
+precio+=25;
+}
+
+addToCart(nombre,precio);
+
+volverInicio();
+}
+
+/* =========================
+FRAPPES BASE AGUA
+========================= */
+
+let frappeAgua={};
+
+function abrirFrappeAgua(){
+
+frappeAgua={};
+
+const config=products.find(
+p=>p.categoria==='FRAPPES BASE AGUA'
+).config;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE TU SABOR
+</div>
+`;
+
+config.sabores.forEach(s=>{
+
+html+=`
+<button class="cat-btn"
+onclick="selectFrappeAgua('${s}')">
+${s}
+</button>
+`;
+
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function selectFrappeAgua(sabor){
+
+frappeAgua.sabor=sabor;
+
+const config=products.find(
+p=>p.categoria==='FRAPPES BASE AGUA'
+).config;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE TU TAMAÑO
+</div>
+`;
+
+config.vasos.forEach(v=>{
+
+html+=`
+<button class="cat-btn"
+onclick="finalizarFrappeAgua('${v.nombre}',${v.precio})">
+${v.nombre} $${v.precio}
+</button>
+`;
+
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function finalizarFrappeAgua(vaso,precio){
+
+addToCart(
+`FRAPPÉ BASE AGUA (${frappeAgua.sabor} - ${vaso})`,
+precio
+);
+
+volverInicio();
+}
+
+/* =========================
+FRAPPES BASE LECHE
+========================= */
+let frappeLeche={};
+
+function abrirFrappeLeche(){
+
+frappeLeche={};
+
+const config=products.find(
+p=>p.categoria==='FRAPPES BASE LECHE'
+).config;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE TU SABOR
+</div>
+`;
+
+config.sabores.forEach(s=>{
+
+html+=`
+<button class="cat-btn"
+onclick="selectFrappeLeche('${s}')">
+${s}
+</button>
+`;
+
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function selectFrappeLeche(sabor){
+
+frappeLeche.sabor=sabor;
+
+const config=products.find(
+p=>p.categoria==='FRAPPES BASE LECHE'
+).config;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE TU VASO
+</div>
+`;
+
+config.vasos.forEach(v=>{
+
+html+=`
+<button class="cat-btn"
+onclick="selectVasoFrappeLeche('${v.nombre}',${v.precio})">
+${v.nombre} $${v.precio}
+</button>
+`;
+
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function selectVasoFrappeLeche(vaso,precio){
+
+frappeLeche.vaso=vaso;
+frappeLeche.precio=precio;
+
+const config=products.find(
+p=>p.categoria==='FRAPPES BASE LECHE'
+).config;
+
+let html=`
+<div class="category">
+
+<div class="category-name">
+¿AGREGAR ESPECIALIDAD?
+</div>
+
+<button class="cat-btn"
+onclick="finalizarFrappeLeche('',0)">
+SIN ESPECIALIDAD
+</button>
+`;
+
+config.especialidades.forEach(e=>{
+
+html+=`
+<button class="cat-btn"
+onclick="finalizarFrappeLeche('${e}',20)">
+${e} +$20
+</button>
+`;
+
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function finalizarFrappeLeche(especial,extra){
+
+let nombre=
+`FRAPPÉ BASE LECHE (${frappeLeche.sabor} - ${frappeLeche.vaso}`;
+
+if(especial){
+nombre+=` + ${especial}`;
+}
+
+nombre+=`)`;
+
+addToCart(
+nombre,
+frappeLeche.precio + extra
+);
+
+volverInicio();
+}
+
+/* =========================
+LICUADOS
+========================= */
+
+let licuado={};
+
+function abrirLicuados(){
+
+licuado={extras:[]};
+
+const config=products.find(
+p=>p.categoria==='LICUADOS'
+).config;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE TU SABOR
+</div>
+`;
+
+config.sabores.forEach(s=>{
+
+html+=`
+<button class="cat-btn"
+onclick="selectLicuadoSabor('${s}')">
+${s}
+</button>
+`;
+
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function selectLicuadoSabor(sabor){
+
+licuado.sabor=sabor;
+
+const config=products.find(
+p=>p.categoria==='LICUADOS'
+).config;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE EL TAMAÑO
+</div>
+`;
+
+config.vasos.forEach(v=>{
+
+html+=`
+<button class="cat-btn"
+onclick="selectLicuadoVaso('${v.nombre}',${v.precio})">
+${v.nombre} $${v.precio}
+</button>
+`;
+
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function selectLicuadoVaso(nombre,precio){
+
+licuado.vaso=nombre;
+licuado.precio=precio;
+
+document.getElementById('products').innerHTML=`
+<div class="category">
+
+<div class="category-name">
+EXTRAS OPCIONALES
+</div>
+
+<button class="cat-btn"
+onclick="finalizarLicuado('🌾 AVENA',15)">
+AVENA +$15
+</button>
+
+<button class="cat-btn"
+onclick="finalizarLicuado('🥛 LECHE DESLACTOSADA',10)">
+LECHE DESLACTOSADA +$10
+</button>
+
+<button class="cat-btn"
+onclick="finalizarLicuado('',0)">
+SIN EXTRAS
+</button>
+
+</div>
+`;
+}
+
+function finalizarLicuado(extra,extraPrecio){
+
+let nombre=
+`LICUADO (${licuado.sabor} - ${licuado.vaso}`;
+
+if(extra){
+nombre+=` + ${extra}`;
+}
+
+nombre+=`)`;
+
+addToCart(
+nombre,
+licuado.precio + extraPrecio
+);
+
+volverInicio();
+}
+
+/* =========================
+COCTELES DE FRUTA
+========================= */
+
+let coctel={};
+
+function abrirCocteles(){
+
+coctel={};
+
+const config=products.find(
+p=>p.categoria==='CÓCTELES DE FRUTA'
+).config;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE LA FRUTA
+</div>
+`;
+
+config.frutas.forEach(f=>{
+
+html+=`
+<button class="cat-btn"
+onclick="selectCoctelFruta('${f}')">
+${f}
+</button>
+`;
+
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function selectCoctelFruta(fruta){
+
+coctel.fruta=fruta;
+
+const config=products.find(
+p=>p.categoria==='CÓCTELES DE FRUTA'
+).config;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE EL TAMAÑO
+</div>
+`;
+
+config.tamaños.forEach(t=>{
+
+html+=`
+<button class="cat-btn"
+onclick="finalizarCoctel('${t.nombre}',${t.precio})">
+${t.nombre} $${t.precio}
+</button>
+`;
+
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function finalizarCoctel(tamaño,precio){
+
+addToCart(
+`CÓCTEL DE FRUTA (${coctel.fruta} - ${tamaño})`,
+precio
+);
+
+volverInicio();
+}
+
+</script>
+</div>
+
+<script>
+/* V21 AJUSTES CORREGIDOS */
+
+function mostrarMenuPrincipalAdmin(){
+  const form=document.getElementById('formProducto');
+  const edit=document.getElementById('editProductsList');
+  const disable=document.getElementById('disableProductsList');
+  const main=document.getElementById('adminMainButtons');
+
+  if(form) form.style.display='none';
+  if(edit) edit.style.display='none';
+  if(disable) disable.style.display='none';
+  if(main) main.style.display='block';
+
+  const volver=document.getElementById('backAdminFixed');
+  if(volver) volver.remove();
+}
+
+const _openAdminOriginal = openAdmin;
+openAdmin = function(){
+  let pass = prompt('Contraseña');
+  if(pass==='1234'){
+    document.getElementById('adminPanel').classList.add('active');
+    mostrarMenuPrincipalAdmin();
+  }else{
+    alert('Contraseña incorrecta');
+  }
+}
+
+toggleFormProducto = function(){
+  mostrarMenuPrincipalAdmin();
+
+  document.getElementById('formProducto').style.display='block';
+  document.getElementById('adminMainButtons').style.display='none';
+
+  let b=document.getElementById('backAdminFixed');
+  if(!b){
+    b=document.createElement('button');
+    b.id='backAdminFixed';
+    b.innerHTML='↩';
+    b.style='position:absolute;top:10px;right:10px;width:45px;height:45px;border-radius:50%;border:none;background:linear-gradient(180deg,#ffd54f,#ffb300);color:#3a0055;color:#fff;font-weight:900;z-index:99999;';
+    b.onclick=mostrarMenuPrincipalAdmin;
+    document.getElementById('adminPanel').appendChild(b);
+  }
+
+  renderCategorias();
+}
+
+const _oldAddProduct = addProduct;
+addProduct = function(){
+  _oldAddProduct();
+
+  document.getElementById('newName').value='';
+  document.getElementById('newDesc').value='';
+  document.getElementById('newPrice').value='';
+  document.getElementById('newCategory').value='';
+  document.getElementById('categoriaElegida').innerText='';
+
+  mostrarMenuPrincipalAdmin();
+}
+
+editProduct = function(){
+  mostrarMenuPrincipalAdmin();
+
+  const box=document.getElementById('editProductsList');
+  box.style.display='block';
+  document.getElementById('adminMainButtons').style.display='none';
+
+  box.innerHTML='<h3>SELECCIONA PRODUCTO</h3>';
+
+  products.forEach(cat=>{
+    if(cat.items){
+      cat.items.forEach(item=>{
+        box.innerHTML += `<button class="cat-btn" onclick="loadEditProduct('${item.nombre.replace(/'/g,'')}')">${item.nombre}</button>`;
+      });
+    }
+  });
+
+  mostrarBotonRegreso();
+}
+
+toggleProduct = function(){
+  mostrarMenuPrincipalAdmin();
+
+  const box=document.getElementById('disableProductsList');
+  box.style.display='block';
+  document.getElementById('adminMainButtons').style.display='none';
+
+  box.innerHTML='<h3>SELECCIONA PRODUCTO</h3>';
+
+  products.forEach(cat=>{
+    if(cat.items){
+      cat.items.forEach(item=>{
+        box.innerHTML += `<button class="cat-btn" onclick="activarDesactivarProducto('${item.nombre.replace(/'/g,'')}')">${item.nombre} ${item.agotado?'(DESACTIVADO)':''}</button>`;
+      });
+    }
+  });
+
+  mostrarBotonRegreso();
+}
+</script>
+
+
+<script>
+/* PARCHE V22 - EDICIÓN Y SINCRONIZACIÓN */
+
+function guardarProductos(){
+  localStorage.setItem('productos_menu', JSON.stringify(products));
+}
+
+(function(){
+  const guardados = localStorage.getItem('productos_menu');
+  if(guardados){
+    try{
+      products = JSON.parse(guardados);
+    catch(e){
+  
+
+try{
+  products.forEach(cat=>{
+    if(cat.categoria==='BEBIDAS' && cat.items){
+      cat.items.forEach(i=>{
+        if(i.nombre==='FRAPPES CLÁSICOS' || i.nombre==='FRAPPES PREMIUM'){
+          i.descripcion='';
+        }
+      });
+    }
+  });
+}catch(e){}
+
+  }
+})();
+
+const _oldAddProductV22 = addProduct;
+addProduct = function(){
+  _oldAddProductV22();
+  guardarProductos();
+};
+
+loadEditProduct = function(nombre){
+  let p=null;
+  products.forEach(c=>{
+    if(c.items){
+      c.items.forEach(i=>{
+        if(i.nombre===nombre) p=i;
+      });
+    }
+  });
+
+  if(!p) return;
+
+  document.getElementById('formProducto').style.display='block';
+  document.getElementById('newName').value=p.nombre||'';
+  document.getElementById('newDesc').value=p.descripcion||'';
+  document.getElementById('newPrice').value=p.precio||'';
+
+  window.productoEditando=p;
+
+  let btn=document.getElementById('saveEditBtn');
+  if(!btn){
+    btn=document.createElement('button');
+    btn.id='saveEditBtn';
+    btn.className='admin-btn';
+    btn.innerText='GUARDAR CAMBIOS';
+
+    btn.onclick=function(){
+      if(!window.productoEditando) return;
+
+      window.productoEditando.nombre=document.getElementById('newName').value;
+      window.productoEditando.descripcion=document.getElementById('newDesc').value;
+      window.productoEditando.precio=Number(document.getElementById('newPrice').value);
+
+      guardarProductos();
+      alert('Producto actualizado correctamente');
+    };
+
+    document.getElementById('formProducto').appendChild(btn);
+  }
+};
+
+const _oldToggleEstado = activarDesactivarProducto;
+activarDesactivarProducto = function(nombre){
+  _oldToggleEstado(nombre);
+  guardarProductos();
+};
+
+window.addEventListener('beforeunload', guardarProductos);
+
+let personalizado = {
+tipo:"",
+precio:0,
+fruta:"",
+topping:"",
+untable:""
+};
+
+const frutas = [
+"FRESA 🍓",
+"DURAZNO 🍑",
+"PLÁTANO 🍌",
+"KIWI 🥝",
+"UVA 🍇"
+];
+
+const toppings = [
+"🍪 OREO",
+"🌰 NUEZ",
+"🥜 ALMENDRAS",
+"🍫 M&M",
+"🥥 COCO RALLADO",
+"🍫 FERRERO",
+"🍫 CARLOS V",
+"🥜 MAZAPÁN",
+"🌾 GRANOLA",
+"🍫 CHISPAS DE CHOCOLATE",
+"🍫 KRANKY"
+];
+
+const untables = [
+"🍫 NUTELLA",
+"🍯 CAJETA",
+"🥜 CREMA DE CACAHUATE",
+"🧀 PHILADELPHIA",
+"🍓 MERMELADA FRESA",
+"🫐 MERMELADA ZARZAMORA",
+"🍪 LOTUS"
+];
+
+function abrirCreppaPersonalizada(precio){
+personalizado={
+tipo:"CREPPA",
+precio:precio
+};
+mostrarFrutas();
+}
+
+function abrirMiniHotcakes(precio){
+personalizado={
+tipo:"MINI HOTCAKES",
+precio:precio
+};
+mostrarFrutas();
+}
+
+function abrirWafflePersonalizado(precio){
+personalizado={
+tipo:"WAFFLE",
+precio:precio
+};
+mostrarFrutas();
+}
+
+function mostrarFrutas(){
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE 1 FRUTA
+</div>
+`;
+
+frutas.forEach(f=>{
+html+=`
+<button class="cat-btn"
+onclick="seleccionarFruta('${f}')">
+${f}
+</button>
+`;
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function seleccionarFruta(fruta){
+
+personalizado.fruta=fruta;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE 1 TOPPING
+</div>
+`;
+
+toppings.forEach(t=>{
+html+=`
+<button class="cat-btn"
+onclick="seleccionarTopping('${t}')">
+${t}
+</button>
+`;
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function seleccionarTopping(topping){
+
+personalizado.topping=topping;
+
+let html=`
+<div class="category">
+<div class="category-name">
+ELIGE 1 UNTABLE
+</div>
+`;
+
+untables.forEach(u=>{
+html+=`
+<button class="cat-btn"
+onclick="seleccionarUntable('${u}')">
+${u}
+</button>
+`;
+});
+
+html+=`</div>`;
+
+document.getElementById('products').innerHTML=html;
+}
+
+function seleccionarUntable(untable){
+
+personalizado.untable=untable;
+
+const nombre =
+`${personalizado.tipo}
+(${personalizado.fruta} + ${personalizado.topping} + ${personalizado.untable})`;
+
+addToCart(
+nombre,
+personalizado.precio
+);
+
+volverInicio();
+}
+
+function cotizarDesayuno(){
+
+window.open(
+'https://wa.me/522298727583?text=Hola,%20quiero%20cotizar%20un%20DESAYUNO%20SORPRESA',
+'_blank'
+);
+
+}
+
+</script>
+
+
+<script>
+const saboresClasicos=[
+'🍫 CARLOS V',
+'🍫 SNICKERS',
+'🍪 OREO',
+'☕ MOKA',
+'☕ CAPUCHINO',
+'🍓 FRESA',
+'🍫 NUTELLA',
+'🍓 FRUTOS ROJOS',
+'🥜 MAZAPÁN',
+'🍫 FERRERO',
+'🍫 HERSHEYS'
+];
+
+const saboresPremium=[
+'🍦 MAGNUM',
+'🍫 CHOCORETA',
+'🍫 KINDER DELICE',
+'🍓 GANSITO',
+'🍫 KIT KAT',
+'🍫 CHOCORROL',
+'🐧 PINGÜINO'
+];
+
+function seleccionarFrappeClasico(precio){
+let html='<div class="category"><div class="category-name">ELIGE TU SABOR</div>';
+saboresClasicos.forEach(s=>{
+html+=`<button class="cat-btn" onclick="addToCart('FRAPPÉ CLÁSICO - ${s}',${precio});volverInicio();">${s}</button>`;
+});
+html+='</div>';
+document.getElementById('products').innerHTML=html;
+}
+
+function seleccionarFrappePremium(precio){
+let html='<div class="category"><div class="category-name">ELIGE TU SABOR</div>';
+saboresPremium.forEach(s=>{
+html+=`<button class="cat-btn" onclick="addToCart('FRAPPÉ PREMIUM - ${s}',${precio});volverInicio();">${s}</button>`;
+});
+html+='</div>';
+document.getElementById('products').innerHTML=html;
+}
+</script>
+
+
+<script>
+function seleccionarFruta(fruta){
+personalizado.fruta=fruta;
+
+let html='<div class="category"><div class="category-name">ELIGE 1 FRUTA</div>';
+frutas.forEach(f=>{
+const sel=f===personalizado.fruta?' selected-option':'';
+html+=`<button class="cat-btn${sel}" onclick="seleccionarFruta('${f}')">${f}</button>`;
+});
+html+=`<button class="admin-btn" onclick="mostrarToppingsPaso()">SIGUIENTE</button></div>`;
+document.getElementById('products').innerHTML=html;
+}
+
+function mostrarToppingsPaso(){
+let html='<div class="category"><div class="category-name">ELIGE 1 TOPPING</div>';
+toppings.forEach(t=>{
+const sel=t===personalizado.topping?' selected-option':'';
+html+=`<button class="cat-btn${sel}" onclick="seleccionarTopping('${t}')">${t}</button>`;
+});
+html+=`<button class="admin-btn" onclick="mostrarUntablesPaso()">SIGUIENTE</button></div>`;
+document.getElementById('products').innerHTML=html;
+}
+
+function seleccionarTopping(topping){
+personalizado.topping=topping;
+mostrarToppingsPaso();
+}
+
+function mostrarUntablesPaso(){
+let html='<div class="category"><div class="category-name">ELIGE 1 UNTABLE</div>';
+untables.forEach(u=>{
+const sel=u===personalizado.untable?' selected-option':'';
+html+=`<button class="cat-btn${sel}" onclick="seleccionarUntable('${u}')">${u}</button>`;
+});
+html+=`<button class="admin-btn" onclick="finalizarUntablePaso()">AGREGAR AL CARRITO</button></div>`;
+document.getElementById('products').innerHTML=html;
+}
+
+function seleccionarUntable(untable){
+personalizado.untable=untable;
+mostrarUntablesPaso();
+}
+
+function finalizarUntablePaso(){
+if(!personalizado.fruta || !personalizado.topping || !personalizado.untable){return;}
+const nombre=`${personalizado.tipo} (${personalizado.fruta} + ${personalizado.topping} + ${personalizado.untable})`;
+addToCart(nombre,personalizado.precio);
+volverInicio();
+}
+
+function seleccionarFrappeClasico(precio){
+let html='<div class="category"><div class="category-name">ELIGE TU SABOR</div>';
+saboresClasicos.forEach(s=>{
+html+=`<button class="cat-btn" onclick="this.classList.add('selected-option');setTimeout(()=>{addToCart('FRAPPÉ CLÁSICO - ${s}',${precio});volverInicio();},200)">${s}</button>`;
+});
+html+='</div>';
+document.getElementById('products').innerHTML=html;
+}
+
+function seleccionarFrappePremium(precio){
+let html='<div class="category"><div class="category-name">ELIGE TU SABOR</div>';
+saboresPremium.forEach(s=>{
+html+=`<button class="cat-btn" onclick="this.classList.add('selected-option');setTimeout(()=>{addToCart('FRAPPÉ PREMIUM - ${s}',${precio});volverInicio();},200)">${s}</button>`;
+});
+html+='</div>';
+document.getElementById('products').innerHTML=html;
+}
+</script>
+
+
+<script>
+function abrirSmoothieSabores(precio){
+const sabores=[
+'🍓 FRESA',
+'🥭 MANGO'
+];
+
+let html='<div class="category"><div class="category-name">ELIGE TU SABOR DE SMOOTHIE</div>';
+sabores.forEach(s=>{
+html+=`<button class="cat-btn" onclick="addToCart('SMOOTHIE - ${s}',${precio});volverInicio();">${s}</button>`;
+});
+html+='</div>';
+document.getElementById('products').innerHTML=html;
+}
+</script>
+
+</body>
+</html>
